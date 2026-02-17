@@ -1,0 +1,30 @@
+body {
+  background: #f5efef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.date-card {
+  width: 360px;                 
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.18);
+  text-align: center;
+}
+
+.big-date {
+  font-size: 34px;              
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #e42626;
+}
+
+.small-date {
+  font-size: 18px;              
+  color: #666;
+}

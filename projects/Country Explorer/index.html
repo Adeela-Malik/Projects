@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Country Info Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Country Information</h2>
+
+    <input type="text" id="countryInput" placeholder="Enter country name...">
+    <button id="searchBtn">Search</button>
+
+    <div class="card" id="countryCard" style="display:none;">
+      <img id="flag" class="flag" alt="Country Flag">
+
+      <h3 id="name"></h3>
+      <p><strong>Capital:</strong> <span id="capital"></span></p>
+      <p><strong>Region:</strong> <span id="region"></span></p>
+      <p><strong>Population:</strong> <span id="population"></span></p>
+      <p><strong>Currency:</strong> <span id="currency"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+body{
+    font-family: Arial, sans-serif;
+   background: linear-gradient(135deg, #212d3d 0%, #16335f 100%);
+
+    margin: 0;
+    padding: 20px;
+}
+#weather {
+  width: 500px;
+  padding: 15px;
+  margin: 100px auto;
+  background: #43536b;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(90, 123, 158, 0.15);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+#weather h1 {
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  color: aliceblue;
+}
+
+.card {
+  width: 100%;
+  padding: 30px;
+  margin: 20px auto;
+  background: linear-gradient(135deg, #212d3d 0%, #16335f 100%);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

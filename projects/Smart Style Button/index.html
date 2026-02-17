@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shape Changing Button</title>
+
+<style>
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:#f3f3f3;
+        font-family:Arial, sans-serif;
+    }
+
+    #magicBtn{
+        padding:20px 40px;
+        font-size:20px;
+        border:none;
+        cursor:pointer;
+        transition: all 0.4s ease;
+        background:#4a90e2;
+        color:white;
+        border-radius:10px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<button id="magicBtn">Click Me</button>
+
+<script>
+    const btn = document.getElementById("magicBtn");
+
+    const shapes = ["10px", "500px", "0px", "100px"];
+    const colors = ["#4a90e2", "#e94e77", "#34a853", "#fbbc05", "#9b59b6"];
+    const texts  = ["Click Me", "Nice!", "Again!", "Cool!", "Wow!", "Shape Shift!"];
+
+    btn.addEventListener("click", () => {
+        // Random shape
+        btn.style.borderRadius = shapes[Math.floor(Math.random() * shapes.length)];
+
+        // Random color
+        btn.style.background = colors[Math.floor(Math.random() * colors.length)];
+
+        // Random text
+        btn.textContent = texts[Math.floor(Math.random() * texts.length)];
+
+        // Add a little scale animation
+        btn.style.transform = "scale(1.1)";
+        setTimeout(() => btn.style.transform = "scale(1)", 150);
+    });
+</script>
+
+</body>
+</html>

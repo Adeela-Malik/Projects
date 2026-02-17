@@ -1,0 +1,22 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#e19191;
+    text-align:center;
+    justify-items: center;
+}
+
+.title{
+    margin:20px 0;
+    font-size:32px;
+}
+
+.gallery{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+    gap:15px;
+     justify-items: center;
+     align-items: center;
+}

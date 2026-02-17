@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+
+  <div class="container">
+    <h2>Age Calculator</h2>
+
+    <label for="dob">Enter Date of Birth:</label>
+    <input type="date" id="dob">
+
+    <button onclick="calculateAge()">Calculate Age</button>
+
+    <p>Your Age: <span id="result">--</span></p>
+    <p id="debug"></p>
+  </div>
+
+  <script>
+    function calculateAge() {
+      const dob = document.getElementById("dob").value;
+      if (!dob) {
+        document.getElementById("result").textContent = "Please select a date";
+        document.getElementById("debug").textContent = "";
+        return;
+      }
+
+      const age = getAge(dob); // calling your function from index.js
+      document.getElementById("result").textContent = age;
+     
+      // Debug info to see dates
+      const birthDate = new Date(dob);
+      const debugMsg = "Birth: " + birthDate.toDateString() + " | Today: " + new Date().toDateString();
+      document.getElementById("debug").textContent = debugMsg;
+    }
+  </script>
+  <script src="index.js"></script>
+</body>
+</html>

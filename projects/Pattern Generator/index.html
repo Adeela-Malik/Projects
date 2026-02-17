@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pyramid Pattern Generator</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #3a1c71, #765a5d, #4c838c);
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Pattern Display Area */
+    #output {
+        flex: 1;
+        overflow-y: auto;
+        padding: 20px;
+        white-space: pre;
+        font-size: 20px;
+        color: white;
+        text-align: center;
+        font-family: monospace;
+        display: block; /* FIX: prevents vertical centering */
+    }
+
+    /* Bottom Input Bar */
+    .bottom-bar {
+        width: 100%;
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border-top: 1px solid gold;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    input {
+        width: 120px;
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+        text-align: center;
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        background: gold;
+        color: black;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ffdd55;
+    }
+</style>
+</head>
+<body>
+
+<!-- Pattern Display -->
+<pre id="output">Enter rows below to generate pyramid</pre>
+
+<!-- Bottom Input Bar -->
+<div class="bottom-bar">
+    <input type="number" id="rows" placeholder="Rows (max 40)">
+    <button onclick="generatePyramid()">Generate</button>
+</div>
+
+<script>
+function generatePyramid() {
+    let rows = document.getElementById("rows").value;
+    let output = document.getElementById("output");
+
+    if (rows > 40) {
+        output.textContent = "❗ Maximum allowed rows is 40.";
+        return;
+    }
+
+    if (rows < 1) {
+        output.textContent = "❗ Please enter a valid number.";
+        return;
+    }
+
+    let pattern = "";
+
+    for (let i = 1; i <= rows; i++) {
+        let spaces = " ".repeat(rows - i);
+        let stars = "*".repeat(2 * i - 1);
+        pattern += spaces + stars + "\n";
+    }
+
+    output.textContent = pattern;
+
+    // Auto-scroll to top (useful for large patterns)
+    output.scrollTop = 0;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+.video-container {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  height: 100vh;             /* full screen height */
+  width: 100vw;      /* full screen width */
+  object-fit: cover; /* stretch + crop to fill */
+
+}
+
+<div class="blur-wrapper">
+  <img src="image/clouds.jpg" class="image" alt="Clouds">
+</div>
